@@ -1,0 +1,62 @@
+{
+  "catalog_version": "1.0",
+  "connectors": [
+    {
+      "id": "skillforge-project-manager",
+      "name": "SkillForge Project Manager",
+      "type": "custom-mcp",
+      "category": "project-management",
+      "description": "Recuperer les taches et leurs statuts",
+      "capabilities": [
+        "project tracking",
+        "task retrieval",
+        "progress analysis",
+        "risk analysis"
+      ],
+      "verified_tools": ["get_tasks"],
+      "connection_status": "to_verify"
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive",
+      "type": "remote-connector",
+      "category": "document-management",
+      "description": "Rechercher et consulter des documents",
+      "capabilities": [
+        "document search",
+        "document retrieval",
+        "document analysis"
+      ],
+      "verified_tools": [],
+      "connection_status": "unknown"
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "type": "remote-connector",
+      "category": "communication",
+      "description": "Rechercher et consulter des emails",
+      "capabilities": [
+        "email search",
+        "email reading",
+        "email summarization"
+      ],
+      "verified_tools": [],
+      "connection_status": "unknown"
+    },
+    {
+      "id": "google-calendar",
+      "name": "Google Calendar",
+      "type": "remote-connector",
+      "category": "scheduling",
+      "description": "Consulter les evenements et les rendez-vous",
+      "capabilities": [
+        "calendar access",
+        "event retrieval",
+        "meeting planning"
+      ],
+      "verified_tools": [],
+      "connection_status": "unknown"
+    }
+  ]
+}

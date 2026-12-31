@@ -1,0 +1,9 @@
+{
+  "name": "skillforge-project-assistant",
+  "displayName": "SkillForge Project Assistant",
+  "version": "1.0.0",
+  "description": "Assistant intelligent pour analyser les tâches, générer des rapports et identifier les priorités d'un projet.",
+  "author": {
+    "name": "Hajar"
+  }
+}

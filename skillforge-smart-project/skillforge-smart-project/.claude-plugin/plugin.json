@@ -1,0 +1,9 @@
+{
+  "name": "skillforge-smart-project",
+  "displayName": "SkillForge Smart Project",
+  "version": "1.0.0",
+  "description": "Génère des rapports d'avancement et analyse les risques d'un projet informatique à partir des tâches du Connector SkillForge Project Manager.",
+  "author": {
+    "name": "SkillForge AI"
+  }
+}

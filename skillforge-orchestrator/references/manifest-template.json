@@ -1,0 +1,9 @@
+{
+  "name": "plugin-name",
+  "displayName": "Plugin Display Name",
+  "version": "1.0.0",
+  "description": "Plugin description",
+  "author": {
+    "name": "SkillForge AI"
+  }
+}

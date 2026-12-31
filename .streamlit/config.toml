@@ -1,0 +1,20 @@
+[theme]
+base = "dark"
+primaryColor = "#A78BFA"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#151D30"
+textColor = "#E9EDF8"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#10172A"
+secondaryBackgroundColor = "#202A42"
+textColor = "#DCE4F8"
+
+[server]
+address = "127.0.0.1"
+port = 8501
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
